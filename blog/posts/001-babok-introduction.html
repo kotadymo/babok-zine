@@ -1,0 +1,124 @@
+<!--
+Blogger投稿管理メモ（公開時は削除）
+記事番号: 001
+Bloggerタイトル: 【BABOK】BABOKとは？ビジネスアナリシスの基本を初心者向けに解説｜馬木まき、魔法の王国に赴任する！【001】
+ファイル名: 001-babok-introduction.html
+パーマリンク: 001-babok-introduction
+検索向け説明文: BABOKとは何か、ビジネスアナリシスとPM・ITIL・品質管理の違い、6知識エリア、ECBAとの関係を、馬木まきとランプの精の物語で解説。
+ラベル: BABOK, ECBA, ビジネスアナリシス, 要求分析, BABOK入門, 物語で学ぶBABOK
+ステータス: 第1稿／レビュー待ち／Blogger未投稿
+対応学習範囲: BABOK導入、BA専門職・BA理解
+アイキャッチ案: 青と金の衣装の馬木まきが王国の市場の行列を見て困惑し、白ひげの青いランプの精が窓口を指して助言する。16:9、映画ロゴなし。
+アイキャッチ: 未生成
+吹き出し画像: blog-img/babok/icon/icon-maki.webp と icon-genie.webp の登録確認後に挿入。現時点では話者名のみ。
+-->
+<article class="babok-series-article">
+  <p><strong>「お客様に言われた機能を作ったのに、なぜ喜んでもらえないの？」「要件定義では何から考えるべき？」「BABOKってPMBOKとどう違うの？」</strong>。そんな疑問を持つ方へ、魔法の王国を舞台にビジネスアナリシスを学ぶシリーズを始めます。</p>
+  <p>第1話では、馬木まきと物知りなランプの精が、願いをかなえることと問題を解決することの違いを考えます。読後にはBABOKの位置付け、BAの役割、他のマネジメント分野との違いを説明できるようになることを目指します。</p>
+  <p><small>本シリーズは映画『アラジン』（1992年）に着想を得た非公式の独立学習教材です。以下の馬木まき、解説役のランプの精、王国の改善活動や数値は教材用の創作であり、映画本編の出来事ではありません。映画の内容に触れる箇所があります。</small></p>
+  <!-- アイキャッチ挿入位置 -->
+  <h2>馬木まき、魔法の王国に赴任する！</h2>
+  <h3>映画『アラジン』の世界</h3>
+  <p>アグラバーに暮らす青年アラジンは、不思議なランプと出会い、魔法の力を借りることになります。王女ジャスミンとの出会いも、彼が自分の生き方を見つめ直すきっかけとなります。望んでいた姿になれる力があっても、それだけで人の悩みや関係がすべて解決するわけではありません。</p>
+  <p>もし、その魔法を王国の仕事に使えるとしたらどうでしょう。問題のある場所に魔法をかけるだけで、住民は幸せになれるのでしょうか。</p>
+  <h3>ここからは馬木まきのオリジナルストーリー</h3>
+  <p>朝日を浴びた市場には、香辛料や織物を売る店が並んでいます。青と金の衣装をまとった馬木まきは、王宮から届いた任命書を手に歩いていました。今日から彼女は王国の業務改善を支援するビジネスアナリストです。</p>
+  <p>王宮に着くと、王は市場の営業許可や相談を受け付ける窓口に長い行列ができていると話しました。商人たちは店を離れて何時間も待つことがあり、遠い村から来た住民の中には、日が暮れる前に帰れず困っている人もいるそうです。</p>
+  <p>王は魔法で窓口を増やす案を示し、早く改善してほしいとまきに依頼しました。まきは早速、現地を訪れます。受付台の前に人が集まる一方で、奥の棚には審査待ちの書類が積まれていました。書類が足りずに帰る商人もいます。受付係は忙しそうですが、いったいどこが一番の原因なのでしょう。</p>
+  <p>まきは持参したランプを取り出しました。青い煙の中から現れたのは、立派な白ひげをたくわえた年老いたランプの精です。王国の仕事や人々の暮らしに詳しい、まきの学びの案内役です。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとランプの精の会話">
+    <div class="dialogue-line dialogue-line--maki"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>王様から窓口を増やしてほしいと言われました！ 魔法で新しい窓口を三つ作れば、行列も短くなりますよね？</p></div></div>
+    <div class="dialogue-line dialogue-line--ai"><div class="dialogue-bubble"><p class="dialogue-message"><strong>ランプの精：</strong>ほほう。では、あの行列は窓口の数が足りないからできていると、どうやって確かめたのじゃ？</p></div></div>
+    <div class="dialogue-line dialogue-line--maki"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>えっ、まだ調べていません。でも、窓口が増えれば一度に多くの人を受け付けられますよね。</p></div></div>
+    <div class="dialogue-line dialogue-line--ai"><div class="dialogue-bubble"><p class="dialogue-message"><strong>ランプの精：</strong>受付の後に審査があるじゃろう。審査する人が足りなければ、受付を増やしても待つ場所が変わるだけかもしれん。</p></div></div>
+    <div class="dialogue-line dialogue-line--maki"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>確かに……。さっきの商人さんは、必要な書類が分からなくて何度も来ていると言っていました。窓口の数とは別の問題ですね。</p></div></div>
+    <div class="dialogue-line dialogue-line--ai"><div class="dialogue-bubble"><p class="dialogue-message"><strong>ランプの精：</strong>そうじゃ。王様の言葉は大切な情報じゃが、まだ解決方法の候補の一つにすぎん。誰が何に困り、どんな状態を望んでいるかを調べるのじゃ。</p></div></div>
+    <div class="dialogue-line dialogue-line--maki"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>王様の指示を疑うということですか？</p></div></div>
+    <div class="dialogue-line dialogue-line--ai"><div class="dialogue-bubble"><p class="dialogue-message"><strong>ランプの精：</strong>否定するのではないぞ。指示の背景を確かめ、より良い方法があれば根拠とともに提案する。決めるのは権限を持つ者じゃ。</p></div></div>
+    <div class="dialogue-line dialogue-line--maki"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>まずは受付の人、審査の人、市場の商人や遠くから来る住民に話を聞きます。実際にどこで待っているのかも調べたいです。</p></div></div>
+    <div class="dialogue-line dialogue-line--ai"><div class="dialogue-bubble"><p class="dialogue-message"><strong>ランプの精：</strong>よい考えじゃ。願いをかなえる前に、願いの意味を知る。それがビジネスアナリシスの入り口じゃよ。</p></div></div>
+    <div class="dialogue-line dialogue-line--maki"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>魔法の力があっても、何に使うべきかは自分たちで考えるんですね！</p></div></div>
+  </div>
+  <p>まきは窓口を増やす案をいったん候補として記録しました。受付が混雑しているという観察、商人が書類不足を訴えたという聞き取り、審査に時間がかかっているかもしれないという仮説を分けて整理します。原因はまだ確定していません。王にも調査の目的を説明し、次の相談に必要な情報を集めることにしました。</p>
+
+  <h2>BABOKとは？ ビジネスアナリシスを学ぶための知識体系</h2>
+  <p>BABOKはBusiness Analysis Body of Knowledgeの略です。IIBA（International Institute of Business Analysis、国際的なビジネスアナリシスの専門団体）が提供するBABOK Guideは、ビジネスアナリシスを実践するための知識や活動、技法を整理したガイドです。本シリーズでは第3版（v3）を基礎に学びます。</p>
+  <p>ビジネスアナリシス（Business Analysis、以下BA）とは、組織が置かれた状況を踏まえ、必要な変化を明らかにし、関係者に価値をもたらす解決策を提案して変革を支援する活動です。ここでいうビジネスは企業の利益だけを指しません。行政、学校、病院、非営利組織などにも適用できます。</p>
+  <p>例えば王国の窓口であれば、住民が申請を終えられること、商人が営業に戻れること、職員が正確に審査できることが価値の候補です。ただし、速さを求めるあまり審査の正確さや公平性を損なってはなりません。誰のための改善なのか、どのような制約があるのかも考えます。</p>
+  <p>BAは要件定義だけを指す言葉ではありません。何を変える必要があるかを調べる活動から、解決策を導入した後に期待した効果が得られているかを評価する活動までを含みます。また、BABOKはどの組織でも同じ順序で作業することを要求する手順書ではありません。状況に応じて活動や技法を選び、必要な分析を繰り返します。</p>
+
+  <h2>願い・ニーズ・要求・ソリューションは同じではない</h2>
+  <p>王から伝えられた「窓口を増やしてほしい」という言葉は、依頼者が考えた解決方法の案です。その背景には、待ち時間を減らしたいという必要性があるかもしれません。このような問題や機会をニーズ（Need）と呼びます。要求（Requirement）はニーズを利用できる形で表したもの、ソリューション（Solution）はニーズに対応するための具体的な手段です。これらの関係は第004話以降で詳しく扱います。</p>
+  <div class="table-scroll"><table>
+  <caption>王国の窓口における情報の整理（教材用の例）</caption>
+  <thead><tr><th scope="col">分類</th><th scope="col">具体例</th></tr></thead>
+  <tbody><tr><td>依頼・要望</td><td>窓口を三つ増やしてほしい</td></tr>
+  <tr><td>ニーズの候補</td><td>待ち時間を減らしたい、書類不足による再来庁を減らしたい</td></tr>
+  <tr><td>要求の候補</td><td>申請者が来庁前に必要書類を確認できること</td></tr>
+  <tr><td>ソリューションの候補</td><td>案内文の改善、予約受付、審査手順の見直し、窓口の増設</td></tr>
+  <tr><td>価値の候補</td><td>住民の時間負担が減る、職員の手戻りが減る</td></tr></tbody></table></div>
+  <p>この表の内容はまだ仮説です。例えば再来庁が多い原因が書類の案内不足であれば、窓口を増やすよりも案内を改善する方が適切かもしれません。一方、本当に受付能力が不足しているなら、増設にも意味があります。BAは最初の要望を否定する仕事ではなく、その妥当性を検討して意思決定を支える仕事なのです。</p>
+  <p>なお、BABOKではチェンジ、ニーズ、ソリューション、ステークホルダー、価値、コンテキストという六つの基本概念を関連付けて理解します。この枠組みをBACCM（Business Analysis Core Concept Model）と呼び、第003話で具体的に学びます。</p>
+
+  <h2>BABOKの6つの知識エリア</h2>
+  <p>BABOK Guide v3は、BAの活動を6知識エリア・30タスクに整理しています。知識エリアは専門知識をまとめた分類であり、タスクはBAが行う活動の単位です。例えば要求の変更を評価する活動は一つのタスクですが、プロジェクト中に何度も実施する可能性があります。</p>
+  <div class="table-scroll"><table><caption>6知識エリアと王国での適用例</caption>
+  <thead><tr><th scope="col">知識エリア</th><th scope="col">タスク数</th><th scope="col">王国で考えること</th></tr></thead>
+  <tbody>
+  <tr><td>ビジネスアナリシスの計画とモニタリング</td><td>5</td><td>誰に何を聞き、どのように分析するか決める</td></tr>
+  <tr><td>引き出しとコラボレーション</td><td>5</td><td>住民や職員から情報を集め、理解を合わせる</td></tr>
+  <tr><td>要求のライフサイクル管理</td><td>5</td><td>要求を追跡し、変更や優先順位、承認を管理する</td></tr>
+  <tr><td>戦略アナリシス</td><td>4</td><td>現状と望ましい将来を比較し、変革の方針を考える</td></tr>
+  <tr><td>要求アナリシスとデザイン定義</td><td>6</td><td>要求を具体化し、実現方法を比較して提案する</td></tr>
+  <tr><td>ソリューション評価</td><td>5</td><td>改善後の効果や限界を調べ、次の行動を提案する</td></tr>
+  </tbody></table></div>
+  <p>このほか、BABOKには50のテクニック、分析的思考やコミュニケーションなどの基礎コンピテンシー、アジャイルやITなどの専門視点が整理されています。テクニックは活動を行うための方法であり、コンピテンシーはその活動を効果的に行うための能力です。インタビューの手順を覚えても、相手の話をよく聴けなければ、必要な情報は得られません。両方を学ぶことが重要です。</p>
+
+  <h2>PMBOK・ITIL・QC検定との違い</h2>
+  <p>これまでのシリーズを読んだ方は、プロジェクト管理やサービス運用、品質管理でも問題を分析していたことを思い出すかもしれません。各分野は互いに重なりますが、主に注目する問いが異なります。</p>
+  <div class="table-scroll"><table><caption>窓口改善での役割と主な成果物の比較</caption>
+  <thead><tr><th scope="col">分野</th><th scope="col">主な問い</th><th scope="col">成果物の例</th></tr></thead>
+  <tbody><tr><td>BABOK・BA</td><td>なぜ変えるのか、何を実現すべきか</td><td>ニーズ一覧、要求、解決策の比較</td></tr>
+  <tr><td>PMBOK・PM</td><td>改善をどう計画し、実現するか</td><td>計画、進捗報告、リスクへの対応</td></tr>
+  <tr><td>ITIL・サービス管理</td><td>サービスをどう提供し、維持・改善するか</td><td>運用手順、サービス評価、改善記録</td></tr>
+  <tr><td>QC検定・品質管理</td><td>求められる品質をどう安定して実現するか</td><td>不良・手戻りの分析、品質指標、対策</td></tr></tbody></table></div>
+  <p>例えばBA担当のまきが窓口のニーズを調べ、PM（プロジェクトマネジャー）が改善計画を調整し、運用担当が新しい手続きの継続提供を支え、品質担当が受付ミスや手戻りの改善に協力する、といった分担が考えられます。ただしこれは教材上の一例です。実際には一人が複数の役割を担うこともあり、PMや運用担当がBA活動を行うこともあります。役職だけで責任を決めつけず、組織で合意した権限を確認します。</p>
+  <p>また、BAが要求を分析したからといって、投資や制度変更を単独で承認できるわけではありません。BAは選択肢とその根拠を示し、関係者が納得できる判断を支援します。</p>
+
+  <h2>実務で使ってみよう：新しいシステムを求められたとき</h2>
+  <p>職場で「問い合わせが多いからチャットボットを導入してほしい」と依頼されたとします。すぐに製品を探す前に、どの種類の問い合わせが多いのか、誰が困っているのか、既存の案内は最新か、回答に必要な情報はどこにあるのかを確認します。</p>
+  <p>もし問い合わせの多くが古い手順書に起因するなら、文書の更新と管理責任の明確化が有効かもしれません。反対に、案内が正しくても探しにくいなら、検索の改善やチャットボットが候補になります。既存の手順を守る必要や情報へのアクセス制約も確認し、費用と期待効果を比較します。</p>
+  <p>最初の一歩として、依頼内容、確認できた事実、未確認の仮説、影響を受ける関係者、次に調べる事項を一枚のメモにまとめてみましょう。まきが王国で作る課題整理メモと同じ考え方です。</p>
+
+  <h2>BABOKとECBAの関係</h2>
+  <p>BABOKは知識体系のガイドであり、資格の名称ではありません。IIBAには入門段階のECBA（Entry Certificate in Business Analysis）、実務経験を踏まえたCCBA（Certification of Capability in Business Analysis）、CBAP（Certified Business Analysis Professional）などがあります。本シリーズはECBAの基礎学習を中心に、BABOK全体を実務にも活用できるように構成します。</p>
+  <p>IIBAは新しい英語版ECBAと翻訳版の学習資料を案内しています。受験する言語によって適用される試験範囲が異なる場合があるため、申し込み前に公式案内を確認してください。本シリーズではBABOK Guide v3とThe Business Analysis Standardを参照し、必要に応じて日本語版・英語版の学習ポイントを区別します。資格取得だけで実務能力のすべてが保証されるわけではありません。</p>
+
+  <h2>理解度チェック</h2>
+  <p>以下は本シリーズ独自の練習問題であり、公式試験問題ではありません。</p>
+  <h3>第1問：最初に行うべきこと</h3>
+  <p>王から窓口を増設するよう依頼されたBA担当者は、行列の原因がまだ分かっていません。最も適切な初動はどれでしょうか。</p>
+  <ol type="A"><li>直ちに増設計画を確定する。</li><li>関係者に話を聞き、現状と依頼の背景を確認する。</li><li>増設は無駄だと判断して依頼を断る。</li><li>最新技術を採用することを先に決める。</li></ol>
+  <details><summary>解答・解説</summary><p><strong>正解：B</strong>。Aは原因や価値を確認する前に手段を固定しているため不適切です。Bは事実を集めてニーズを明確にする行動です。Cは増設が有効な可能性を根拠なく排除しています。Dも技術を先に決めており、ニーズに合う保証がありません。緊急時に暫定対策が必要な場合でも、その判断と原因分析は区別します。</p></details>
+  <h3>第2問：BAとPMの関係</h3>
+  <p>BAとPMの役割に関する説明として、最も適切なものはどれでしょうか。</p>
+  <ol type="A"><li>BAは必ずPMの直属の部下である。</li><li>PMは要求について考えてはならない。</li><li>BAはあらゆる投資を最終承認する。</li><li>BAはニーズや価値を明らかにし、PMなどと協力して変革を支援する。</li></ol>
+  <details><summary>解答・解説</summary><p><strong>正解：D</strong>。Aの報告関係は組織によって異なります。Bは役割の重なりを無視しています。Cは分析と承認の権限を混同しています。DはBAの中心的な関心と他の役割との協働を適切に表しています。</p></details>
+  <h3>第3問：知識エリアの理解</h3>
+  <p>BABOKの知識エリアに関する説明として、正しいものはどれでしょうか。</p>
+  <ol type="A"><li>6知識エリアは活動を分類したもので、必要に応じて反復して使う。</li><li>各知識エリアは一度しか実施できない。</li><li>ソリューション評価は要件定義の前にしか行えない。</li><li>BABOKはITシステムの開発だけに適用される。</li></ol>
+  <details><summary>解答・解説</summary><p><strong>正解：A</strong>。Bは知識エリアを固定工程と誤解しています。Cは評価の実施時期を不当に限定しています。DはBAの適用範囲を狭く捉えすぎています。Aのように状況に合わせて活動を組み合わせることが重要です。</p></details>
+
+  <h2>まとめ：魔法を使う前に、何を変えるのか考えよう</h2>
+  <p>今回のポイントは、BABOKがBAの知識体系であること、BAはニーズを明らかにして価値ある変革を支援する活動であること、そしてPM・サービス管理・品質管理とは協力関係にあることです。要望をそのまま実装するのではなく、背景を確かめる姿勢が重要です。</p>
+  <p>まきはランプをしまい、市場へ向かいました。魔法を使うのはまだ早そうです。次回、第002話「願いをかなえれば問題解決ですか？」では、ビジネスアナリシスの目的と役割をさらに深く考えます。</p>
+  <h2>参考資料</h2>
+  <ul>
+  <li>IIBA, <a href="https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/">BABOK Guide</a></li>
+  <li>IIBA, <a href="https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-1-defining-business-analysis/">The Business Analysis Standard: Defining Business Analysis</a></li>
+  <li>IIBA, <a href="https://www.iiba.org/knowledgehub/the-business-analysis-standard/4-implementing-business-analysis/4-1-who-performs-business-analysis/">Who Performs Business Analysis</a></li>
+  <li>IIBA, <a href="https://www.iiba.org/knowledgehub/business-analysis-standard/4-tasks-and-knowledge-areas/introducing-business-analysis-tasks/">Introducing Business Analysis Tasks</a></li>
+  <li>IIBA, <a href="https://www.iiba.org/business-analysis-certifications/multilanguage-resources/">Multilanguage Resources</a></li>
+  </ul>
+  <p><small>公式資料は2026年12月13日確認。日本語の用語は説明用表記を含みます。</small></p>
+</article>
