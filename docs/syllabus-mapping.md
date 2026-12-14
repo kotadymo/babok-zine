@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.6
+# 学習範囲対応表 v0.7
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -289,3 +289,27 @@ IIBAの公開2025年版Task Cards v2.0を利用。BABOK Guide個別ページで�
 
 8記事修正。コミット：017 2e002a3ab0411ab1f9b6b522f96d8833c7fb850a、022 531a5ee808d256e6fa593aface44b95148b0c016、023 402000588e819b0ad90da415b5f719c4ce4b067b、025 08f21a081ce3f11044e52630c67f0c655be50b78、026 83082c89155ecfe788c16376407ae04423198138、027 b6f95bf7cf63bd8fde23d317eccf46769ab62d61、028 eec26bc408c22886d8b2c1d91f6b6b3b26324214、029 44aba406ecf9d918c9d79c464dabed4f8d770096。
 残課題：6.1〜8.5の15タスクのカード照合、全タスクの指針・関係者・下位要素、50技法、29能力、5視点、Standardの共有価値観、36学習活動の詳細照合、独立校閲。今回の入出力照合は各記事の該当抜粋に限定。A/B/C/Dの最終判定は保留。
+
+
+## 第24工程：6.1〜8.5の公式カード照合（2026-12-14）
+IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の該当説明を置換。公式カードの分類と教材の参照資料・管理記録を区別した。BABOK v3本文の全要素と同一であることは保証しない。
+
+| タスク | 話数 | 入力（カード） | 出力（カード） | 修正コミット | 一次資料 |
+|---|---|---|---|---|---|
+| 6.1 | 032 | ニーズ・確認済み引き出し結果 | 現状記述・ビジネス要求 | 5497d813eb1dc6750b907ff0db68d7c128f2902b | [公式PDF](https://www.iiba.org/contentassets/575d046f190b44b086a90a185aac505e/task-card-analyze-current-state.pdf) |
+| 6.2 | 035 | ビジネス要求 | 将来状態記述・ビジネス目標・潜在価値 | ffb662dfbe3d01398106d4aca29ddcdcb9a0983f | [公式PDF](https://www.iiba.org/contentassets/e104280fece64367b0e496d2af79fb39/task-card-define-future-state.pdf) |
+| 6.3 | 037 | 目標・潜在価値・確認済み引き出し結果・優先順位付け済み要求・影響要因 | リスク分析結果 | e3bbc754277aabf1e3822826a7af150ed5e5b356 | [公式PDF](https://www.iiba.org/contentassets/22b83472699a4ffe9f77df02be893912/task-card-assess-risks.pdf) |
+| 6.4 | 038 | 現状・将来状態記述・関与アプローチ・リスク分析結果 | チェンジ戦略・ソリューションスコープ | 71da32adc37469b7e719527943b9aec1fa93d00f | [公式PDF](https://www.iiba.org/contentassets/b16b612f05ad48e38d2f933cf5dda34c/task-card-define-change-strategy.pdf) |
+| 7.1 | 040 | 引き出し結果 | 仕様化・モデル化済み要求・デザイン | 531f832569ae6a891a8c760924dba05852b554a5 | [公式PDF](https://www.iiba.org/contentassets/fc3cccaed79d45a495c02a4d8d13c7b4/task-card-specify-and-model-req-and-design.pdf) |
+| 7.2 | 047 | 仕様化・モデル化済み要求・デザイン | 検証済み要求・デザイン | 534d6978c2eafa9926dd2c1b6f483d4bee7bbecc | [公式PDF](https://www.iiba.org/contentassets/b31f8cd50b4e44399d72cf2374d18360/task-card-verify-req-and-designs.pdf) |
+| 7.3 | 048 | 仕様化・モデル化済み要求・デザイン | 妥当性確認済み要求・デザイン | 46b9d71d79d9d3da710c2d1c4a1545817d7669e8 | [公式PDF](https://www.iiba.org/contentassets/114fb2aa0bb642e6883a5b766b941b15/task-card-validate-req-and-designs.pdf) |
+| 7.4 | 049 | 要求・情報管理アプローチ・ソリューションスコープ | 要求アーキテクチャ | 2a2f14a53cc415ccb154e94a33b6dd93173aa31f | [公式PDF](https://www.iiba.org/contentassets/8ab2ec308e0546a2a59cf8d813721fd1/task-card-define-req-architecture.pdf) |
+| 7.5 | 050 | 妥当性確認・優先順位付け済み要求・チェンジ戦略・要求アーキテクチャ | デザインオプション | 84cc32ffb2cbb29ed4bf80e1a4ed2ad08d3e1323 | [公式PDF](https://www.iiba.org/contentassets/e544d1966bb24e518b6d35931d47473c/task-card-define-design-options.pdf) |
+| 7.6 | 052 | 潜在価値・デザインオプション | ソリューション推奨 | 6bc45fa093e9b791839d196e36440cd911c35067 | [公式PDF](https://www.iiba.org/contentassets/1c864876dc7e4316b0900171d65f9789/task-card-analyze-potential-value.pdf) |
+| 8.1 | 054 | 実装されたソリューション・ビジネス目標 | 性能測定値 | 58a766f096057271d217511ed136b6e2d45d7a74 | [公式PDF](https://www.iiba.org/contentassets/0274f3c0034c485abed9f6fa353789c4/task-card-measure-solution-performance.pdf) |
+| 8.2 | 055 | 潜在価値・性能測定値 | 性能分析 | 3691393554772495bb35f2caf37cefc51a9c1dfe | [公式PDF](https://www.iiba.org/contentassets/efbbecc5e63b48f3974c81d4c8b4f6c2/task-card-analyze-performance-measures.pdf) |
+| 8.3 | 056 | 実装されたソリューション・性能分析 | ソリューション限界 | 312b8b554009fea16cafce8c354d01720fcdff5d | [公式PDF](https://www.iiba.org/contentassets/d2d60717c6ba4ee58203a2e0f85558ac/task-card-assess-solution-limitations.pdf) |
+| 8.4 | 057 | 実装済み・構築済みソリューション・現状記述・性能分析 | エンタープライズ限界 | c22b4e10ace86b8df67ebd9bdd03b5a4ab63b8d2 | [公式PDF](https://www.iiba.org/contentassets/079c0a1d9d624b3fab2db96c0dd935b3/task-card-assess-enterprise-limitations.pdf) |
+| 8.5 | 058 | ソリューション限界・エンタープライズ限界 | 推奨行動 | 8c242d76e8b3fba00ac5dc245f21cc15e8212ef5 | [公式PDF](https://www.iiba.org/contentassets/19a073362f19461ab2c22fcbb937b22e/task-card-recommend-actions.pdf) |
+
+前回と合わせ、30タスクの主要入出力の照合が一巡。指針・関係者・全要素、技法50・能力29・専門視点5・Standard共有価値観・ECBA活動36の詳細照合、独立校閲、記事横断の整合性検査は未完了。今回の原稿修正は入出力の該当箇所を中心とし、他の記述との全件整合性は未検証。
