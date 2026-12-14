@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.16
+# 学習範囲対応表 v0.17
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -476,3 +476,25 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 
 修正コミット：002 011407a2120f9047b042e619812db3634c1f497f、008 23e9a9e9d46833f20d9dbb3cf2abfc001e0797bb、010 cc88495e236f654e610d5c2b05cdb6b530cc82f1、040 bc495621f36a389151ddfba03beceee751407409、054 769a9a79a272be97661685b2ab041351bec4b7b4。
 12/36活動の担当本文部分評価を実施。残り4.1〜9.4の24活動。054は8.4にも対応するが、領域8の評価は次の工程に残す。002、010、054は推奨5千字超、許容6千字以内。独立校閲・更新後の全件再取得確認・文字数管理表再集計・公式本文全項目照合は未実施。
+
+
+## 第24工程：ECBA活動4.1〜6.4の担当本文評価（2026-12-14）
+既存の36活動独自要約に基づき担当12記事の見出し、関連本文抜粋、演習を再取得して確認。今回は公式資料の新規取得なし。評価基準は前回と同じ（A=定義・具体例・適用判断、B=基本説明あり・補強余地、C=言及のみ、D=記載なし）。修正後は追記内容に基づく暫定自己評価であり公式採点ではない。
+
+| 活動 | 話数 | 修正前→修正後 | 確認根拠・修正 |
+|---|---|---|---|
+| 4.1 | 032 | A→A | 組織能力・文化・外部要因、システム思考と第3問 |
+| 4.2 | 028 | A→A | 変更影響・依存関係、FR-05の保留と第1・3問 |
+| 4.3 | 055 | B→A | 指導下の進捗記録、目標差と追加調査、報告経路 |
+| 4.4 | 058 | B→A | 明確な指針と承認に基づく改善実施支援の仮想例 |
+| 5.1 | 018 | A→A | 信頼関係、公平な聞き取り、傾聴と追問 |
+| 5.2 | 048 | B→A | 指導下の要求草案、利用者・職員との確認、変更記録 |
+| 5.3 | 059 | A→A | 三目標の達成・未達、不一致報告、第1問 |
+| 5.4 | 027 | B→A | ニーズの価値・緊急性、要求優先順位と実装順序を区別 |
+| 6.1 | 051 | A→A | 試作の妥当性確認、限定的な証拠と記録、第3問 |
+| 6.2 | 052 | A→A | 実現可能性、リスク、感度分析と条件付き推奨 |
+| 6.3 | 045 | B→A | 範囲・担当・依存・確認条件と承認後の進捗確認 |
+| 6.4 | 049 | B→A | 指導下での設計変更案、関連モデル・試験候補の更新とレビュー |
+
+修正コミット：027 14bcb8fed4e4ee5e5fc9fa61f8014247808ef019、045 5af3e3caab6dfad01180ea0ede0aee2768ec6975、048 8d93b88973056b60c856e6f2d31b9e422892b425、049 baabcdb7774fa0322ef746e45bd7c7de7a143716、055 ca749e2cc57d5683608e64a2f1bc5840a9a3349d、058 ec23f793062312d7221aebf128b16b7a96bafbe9。
+累計24/36活動の担当本文部分評価。残り7.1〜9.4の12活動。全修正記事は従来の概算文字数で4千〜5千字。新規の実務例は教材独自の仮想例で、正式承認・実測値の追加はない。修正後の全件再取得、独立校閲、進捗管理表再集計、公式全文照合は未実施。055の仮定の地域別再来庁増加と共通ケースの実測値の区別、各記事のBABOKタスク番号とECBA活動番号の表記統一は第25・27工程で再確認する。
