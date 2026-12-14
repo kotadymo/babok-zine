@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.5
+# 学習範囲対応表 v0.6
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -262,3 +262,30 @@ BA専門職2.5%=001/002/016、主要概念5%=003〜009/041、能力5%=全29行�
 
 修正コミット：060 1e262277c706a1ed1e31dc0f0e792d6e48ceabac、061 131c4b9d48f0c7e421c80fe30a692bbb5f31fdf5、064 818b078264d1ab04a00b2afcf0aa9e713e875e2c、065 7fdbb88e13bf16f5b5daccf11397fb6222dc5510、066 e535d496efed6c3d1e9c9f0706728ed7b5ec69f8。
 第23工程の全70話の部分確認は一巡。30タスク・50技法・29能力・5視点・6概念・7原則は割当と基本説明の確認段階。011〜019の詳細検証、全項目の個別A/B/C/D評価、36活動の本文別詳細照合、公式本文の全下位要素の確認、独立校閲は未完了。第24工程と併せて実施する。第069話の日本語補足は今回再検査していない。
+
+
+## 第24工程：公式タスクカードによる入出力照合（2026-12-14）
+IIBAの公開2025年版Task Cards v2.0を利用。BABOK Guide個別ページでは詳細本文が取得できなかったため、公式本文全要素の照合とは区別する。カードでは要求ライフサイクル管理の名称にデザインを明記しているが、BABOK v3の節名は維持する。
+
+一次資料：[計画とモニタリング](https://www.iiba.org/contentassets/5ce9ef21a3a74fe6a0022db85ad70e34/all-task-cards-business-analysis-planning-and-monitoring.pdf)、[引き出しと協働](https://www.iiba.org/contentassets/c7acae5a90d447dea6c0567a393b9028/all-task-cards-elicitation-and-collaboration.pdf)、[要求・デザイン管理](https://www.iiba.org/contentassets/7d0078edc4b842649ce8f91f1155268f/all-task-cards-req-and-designs-life-cycle-mgmt.pdf)。
+
+| タスク | 話数 | 入出力照合結果 |
+|---|---|---|
+| 3.1 | 011 | 主な入出力一致 |
+| 3.2 | 012 | 主な入出力一致 |
+| 3.3 | 013 | 主な入出力一致 |
+| 3.4 | 014 | 主な入出力一致 |
+| 3.5 | 015 | 主な入出力一致 |
+| 4.1 | 017 | 入力と参照情報を分離 |
+| 4.2 | 018 | 主な入出力一致 |
+| 4.3 | 021 | 主な入出力一致 |
+| 4.4 | 022 | 入力・伝達済み情報を明確化 |
+| 4.5 | 023 | BA活動評価を入力、関係者関与を出力として明示 |
+| 5.1 | 025 | 要求・デザインの追跡と追跡先を区別 |
+| 5.2 | 026 | 維持対象・再利用を明確化 |
+| 5.3 | 027 | 入力と判断材料を区別 |
+| 5.4 | 028 | 変更評価と対応推奨を明確化 |
+| 5.5 | 029 | 承認済みの成果と管理記録を区別 |
+
+8記事修正。コミット：017 2e002a3ab0411ab1f9b6b522f96d8833c7fb850a、022 531a5ee808d256e6fa593aface44b95148b0c016、023 402000588e819b0ad90da415b5f719c4ce4b067b、025 08f21a081ce3f11044e52630c67f0c655be50b78、026 83082c89155ecfe788c16376407ae04423198138、027 b6f95bf7cf63bd8fde23d317eccf46769ab62d61、028 eec26bc408c22886d8b2c1d91f6b6b3b26324214、029 44aba406ecf9d918c9d79c464dabed4f8d770096。
+残課題：6.1〜8.5の15タスクのカード照合、全タスクの指針・関係者・下位要素、50技法、29能力、5視点、Standardの共有価値観、36学習活動の詳細照合、独立校閲。今回の入出力照合は各記事の該当抜粋に限定。A/B/C/Dの最終判定は保留。
