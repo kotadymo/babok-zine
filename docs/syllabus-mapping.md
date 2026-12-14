@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.13
+# 学習範囲対応表 v0.14
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -424,3 +424,17 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | ツールとテクノロジー | 3 | 062 | 同上 | 同上 |
 
 29/29の名称・分類と総復習3記事の行動・評価例を確認。主担当の個別記事との全件横断照合、BABOK本文の公式有効性指標との照合、独立校閲は未完了。次は5専門視点、Standard共有価値観、ECBA36活動の詳細確認。文字数管理表の再集計は未実施。
+
+
+## 第24工程：5専門視点の詳細確認（2026-12-14）
+一次資料：[BABOK Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[IIBA日本支部 BAとは](https://japan.iiba.org/page/aboutba)。公式公開目次・概要と063〜066の本文を参照。変革範囲、BA範囲、技法、能力、六知識エリアへの影響について教材独自の適用例を確認・補強。個別章の全下位要素との逐項照合ではない。
+
+| 視点 | 話数 | 確認・修正 | コミット |
+|---|---|---|---|
+| 11.1 アジャイル | 063 | Scrumの責任区分と一般的なアジャイルを区別、反復計画の通知試行・拡大を紙経路検討・承認後再測定に統一、能力・技法補強 | f061c197ddbe4526242516b79b97679cb47a997b |
+| 11.2 BI | 064 | データ管理責任、変革範囲、技法・能力、受付開始の表記修正 | 75feb45eaf072483217c03306000e6fcbe0f3539 |
+| 11.3 IT | 065 | 導入から廃止までの影響、移行要求、専門家との分担、技法・能力 | 881fce9c754802889ac5f55c4a04081f365dbf59 |
+| 11.4 ビジネスアーキテクチャ | 066 | 戦略・能力・価値・情報・組織、技法・能力 | 2b3f1bb34b74638b02d6acd037c66c8df67f2756 |
+| 11.5 BPM | 066 | 組織横断プロセス、責任者、継続管理、技法・能力 | 同上 |
+
+5/5視点の担当本文確認・補強が一巡。次はStandard原則・共有価値観、ECBA36学習活動の詳細確認。公式第11章全文との照合、独立校閲、文字数管理表再集計、記事横断の全整合性検証は未完了。
