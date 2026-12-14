@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.9
+# 学習範囲対応表 v0.10
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -352,3 +352,22 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 10.20 | 039 | ROI・NPVに単純回収期間とNPVゼロの便益境界を追加 | 6531e5ca51594a8fec5303aed37c412aa8167ef9 |
 
 20/50技法の担当本文の部分検査が一巡。公式本文の利用上の考慮事項全項目の照合、独立校閲、残り10.21〜10.50の本文確認、進捗管理表の文字数更新は未完了。
+
+
+## 第24工程：技法10.21〜10.30の本文確認・補強（2026-12-14）
+担当10記事を再取得し、該当する技法の説明、具体例、適用条件・限界を確認した。今回は既存の公式目次対応を利用し、外部公式資料の再取得・個別技法全文との照合は行っていない。以下の補足は教材独自の実務説明。
+
+| 技法 | 話数 | 確認・補強 | コミット |
+|---|---|---|---|
+| 10.21 | 024 | 募集条件、進行、記録、個別面談との使い分け | 0b3c323954581adf7f8e11ef3f345d101de5eb4c |
+| 10.22 | 049 | 抽象度、上位目的との整合、分解終了条件 | f0d7df6b4013ef44c4dba1ec4e251241d45fc9c4 |
+| 10.23 | 014 | 定義、責任者、適用範囲、辞書との違いあり | 変更なし |
+| 10.24 | 065 | 境界、入出力、例外、責任分界あり | 変更なし |
+| 10.25 | 018 | 質問形式、追問、記録、偏りと限界あり | 変更なし |
+| 10.26 | 026 | 項目追跡と要求トレース、完了条件・証拠の区別 | 2aaa7b4d0a8696bf193f45e0d5411236219f167d |
+| 10.27 | 015 | 振り返り、担当、期限、効果評価と限界あり | 変更なし |
+| 10.28 | 054 | 指標・KPI・目標値・実測値の区別 | d6284e8dee4ee65f083cc88cfc0e9556bdbb7873 |
+| 10.29 | 017 | マインドマップと質問票の使い分け、図解あり | 変更なし |
+| 10.30 | 041 | 品質条件の優先度、検証費用、未承認閾値の扱い | a8e3e3a49cecf20a18a8d9e36164a954c3af24a3 |
+
+30/50技法の担当本文の部分検査が一巡。残り10.31〜10.50、公式本文の全利用上の考慮事項との照合、独立校閲、進捗管理表の文字数更新は未完了。
