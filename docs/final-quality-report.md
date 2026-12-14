@@ -47,4 +47,7 @@ ECBA現行英語版は公式Blueprint V1.1に基づき50問・75分・9領域と
 
 ## GitHub反映状況
 
-作業用ブランチ上で修正と資料更新を行った。差分、コミット、Pull Request、mainへの反映、リモートからの再取得結果はGitHub作業後に追記する。
+- 作業ブランチ：`editorial/full-review-v2`。Pull Request [#1](https://github.com/kotadymo/babok-zine/pull/1) は競合なしで2026-12-14にmainへsquash mergeされた。
+- PRのマージコミット：`204e642809a37afa96c55bfa1929f8610707e774`。PRで変更した80ファイルをmainから再取得し、すべてのblob SHAがレビュー済み内容と一致することを確認した。
+- 本報告のマージ結果追記後も、mainから本ファイルを再取得して更新後のblob SHAを照合した。
+- Blogger公開判定は、上記の未解決事項が解消するまで保留とする。
