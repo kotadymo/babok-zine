@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.14
+# 学習範囲対応表 v0.15
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -127,7 +127,7 @@
 ## 新ECBA 36活動（独自要約）
 | 活動ID | 学習行動 | 主担当話 |
 |---|---|---|
-| 1.1 | BAの役割と変革への貢献 | 002 |
+| 1.1 | BAの定義・変革への貢献・状況別の主要活動 | 002 |
 | 1.2 | 6概念の相互関係と適用 | 003 |
 | 1.3 | 業界を越えた価値創出 | 008 |
 | 1.4 | 成果の評価と価値実現 | 054 |
@@ -141,16 +141,16 @@
 | 3.4 | 要求とデザインの進化 | 040 |
 | 4.1 | 組織・環境・関係者要因 | 032 |
 | 4.2 | プロセスと変更影響 | 028 |
-| 4.3 | 目標への進捗と適応支援 | 055 |
-| 4.4 | 指針内の改善支援 | 058 |
+| 4.3 | 指示のもとで目標への進捗を追跡し適応を支援 | 055 |
+| 4.4 | 明確な指針のもとで簡単な改善を提案・実施支援 | 058 |
 | 5.1 | 引き出しと信頼形成 | 018 |
-| 5.2 | 明確な要求とニーズ確認 | 048 |
+| 5.2 | 指導のもとで要求を明記し関係者とニーズを確認 | 048 |
 | 5.3 | ニーズと成果の比較・不一致報告 | 059 |
-| 5.4 | 価値と緊急性による優先支援 | 027 |
-| 6.1 | 解決策の妥当性確認・記録 | 051 |
+| 5.4 | 価値と緊急性によるニーズの優先順位付け支援 | 027 |
+| 6.1 | 解決策の妥当性確認の基本概念と結果の記録 | 051 |
 | 6.2 | 実現可能性・リスクによる選択支援 | 052 |
 | 6.3 | 範囲定義と実装計画・監視の協働 | 045 |
-| 6.4 | 設計成果物の更新 | 049 |
+| 6.4 | 設計成果物の作成・更新支援 | 049 |
 | 7.1 | 相手別の伝達 | 022 |
 | 7.2 | 役割・利害・影響分析 | 012 |
 | 7.3 | 協働と継続的なフィードバック | 023 |
@@ -159,7 +159,7 @@
 | 8.2 | 価値の機会と障害 | 057 |
 | 8.3 | 解決策と目標の関連を説明 | 053 |
 | 8.4 | 価値に対応したKPI | 054 |
-| 9.1 | 情報品質の確認・記録 | 021 |
+| 9.1 | 情報品質と状況への適合確認・結果記録 | 021 |
 | 9.2 | 制約と計画調整 | 038 |
 | 9.3 | 技術動向評価と統合支援 | 065 |
 | 9.4 | 業界標準・枠組みの適用 | 066 |
@@ -438,3 +438,16 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 11.5 BPM | 066 | 組織横断プロセス、責任者、継続管理、技法・能力 | 同上 |
 
 5/5視点の担当本文確認・補強が一巡。次はStandard原則・共有価値観、ECBA36学習活動の詳細確認。公式第11章全文との照合、独立校閲、文字数管理表再集計、記事横断の全整合性検証は未完了。
+
+
+## 第24工程：Standard原則・共有価値観と新旧ECBA範囲（2026-12-14）
+公式資料：[Standard 3.2](https://www.iiba.org/knowledgehub/the-business-analysis-standard/3-mindset-for-effective-business-analysis/3-2-the-way-to-think-about-business-analysis/)、[Standard 3.3](https://www.iiba.org/knowledgehub/the-business-analysis-standard/3-mindset-for-effective-business-analysis/3-3-business-analysis-principles/)、[ECBA Exam Blueprint V1.1 pp.1–3](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf)、[日本語版ECBA Handbook 2025年8月版 p.5](https://www.iiba.org/globalassets/certification/ecba/files/ja/ja_ecba-handbook.pdf)、[多言語試験案内](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。公式PDFの該当ページを画像・テキストで確認。
+
+| 対象 | 確認・修正 | コミット |
+|---|---|---|
+| 010 | 七原則の英語表記2件を修正、共有価値観9項目と独自行動例を追加 | 3a1d283bf7fb097b938dc52edf750b0fa9f94573 |
+| 068 | 九領域の冒頭説明、英語新方式と従来日本語方式の区別、公式参照先 | 1e6640e0135b1f53a56dc7d09e7130ab657ffe4a |
+| 069英語 | 50問75分・九領域の公式出典と教材換算の注記 | 8f78999bad6e2aa84e6d9f2d17b97bb8424f087b |
+| 069日本語補足 | 50問60分・五領域と下位比率の公式出典、端数調整注記 | e40b3e07daabf7d375f60037135f0fc399be7c0a |
+
+36活動はBlueprint pp.2–3と対応表の独自要約を照合し、指導下の活動、ニーズ優先順位、設計成果物作成、情報の状況適合等を補正。各担当記事の本文を今回すべて再取得して確認したわけではない。BACCM六概念・BA役割と責任・アプローチの担当本文の詳細照合、36活動の本文別評価、模試全設問の監査、独立校閲、進捗表再集計は残る。010は5377字（既存の4千〜5千字目標を超過、3千〜6千字の許容範囲）。
