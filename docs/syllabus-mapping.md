@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.11
+# 学習範囲対応表 v0.12
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -390,3 +390,22 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 10.40 | 034 | 正式な技法名を見出しに明示、原因仮説の反証と対策評価 | 25d11dabe191e2d95a42feedb587a428f64eea73 |
 
 40/50技法の担当本文の部分検査が一巡。残り10.41〜10.50の本文確認、公式全文との利用上の考慮事項の照合、独立校閲、執筆進捗管理表の文字数更新は未完了。034の既存本文の「5Whyを十分な根拠が得られるまで続ける」といった表現は、原因の深さと証拠の区別について最終校閲で再確認する。
+
+
+## 第24工程：技法10.41〜10.50の本文確認・補強（2026-12-14）
+担当8記事の関連本文を再取得し、10技法の説明・適用例・限界を部分確認。既存の公式目次対応を利用し、公式個別技法全文との再照合は行っていない。追加例は教材独自。
+
+| 技法 | 話数 | 確認・補強 | コミット |
+|---|---|---|---|
+| 10.41 | 045 | 境界・外部接点・変更管理あり | 変更なし |
+| 10.42 | 046 | ユースケース図との役割の違い | 05ec5a3edec7dd2fa7ea9ab22574398813d144c8 |
+| 10.43 | 012 | 一覧・マップ・ペルソナの使い分けと限界あり | 変更なし |
+| 10.44 | 049 | 審査状態と通知状態の分離案、遷移条件 | c95fc9d279cbb32fb395e31cbf2fee8b70e1124e |
+| 10.45 | 019 | 予備調査・回答率・一般化の限界 | f3b86a1bccf9d3a866ad486c59378affbfc2d76e |
+| 10.46 | 033 | 内外の区分、根拠、戦略仮説あり | 変更なし |
+| 10.47 | 046 | 独自SVGユースケース図とシナリオの役割 | 05ec5a3edec7dd2fa7ea9ab22574398813d144c8 |
+| 10.48 | 046 | 3Cと受入条件、他モデルとの補完 | 05ec5a3edec7dd2fa7ea9ab22574398813d144c8 |
+| 10.49 | 050 | 共通デモ条件、証拠不足、再評価 | 1e90f86a5aa74e37d3fe45a46f9998dcfca0e7f2 |
+| 10.50 | 020 | フォーカスグループとの選択、終了時確認 | 6551a48679e5641d8818ec8eb9ff64a4a89d9f79 |
+
+50/50技法の担当本文部分検査が一巡。公式全文の利用上の考慮事項との照合、29基礎能力、5専門視点、Standard共有価値観、ECBA36活動の詳細検証、独立校閲、進捗管理表の再集計、SVGのBlogger実表示確認は未完了。次は29基礎能力の詳細検証。
