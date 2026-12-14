@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.4
+# 学習範囲対応表 v0.5
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -231,3 +231,34 @@ BA専門職2.5%=001/002/016、主要概念5%=003〜009/041、能力5%=全29行�
 
 修正コミット：047 b437e62f1041dd817076e80b57847c4d288466b1、048 5d3a73c8dd6232eca74dcd28fb2518c648387394、050 75e847edc591a64d6cddd1e9cd3c2828c530295e、054 72b5225f361311683cedbe914b43d24b6993b389、055 37dcf0c802bc96ff93972c0314410b9dd5de0e64。
 残課題：060〜070、001〜010、011〜019の詳細確認。KPI識別子の全記事横断確認、049の状態名の一貫性、VAL-01の版管理、技法の適用条件・限界、公式本文全要素照合、項目別A/B/C/D判定は未完了。
+
+
+## 第23工程：001〜010・060〜070の本文部分検査（2026-12-14）
+21記事を再取得し、見出しと本文抜粋を確認。IIBA Standard 3.3・3.4、BABOK Perspectivesの公開ページを参照した。全下位要素の公式本文照合ではない。
+
+| 話数 | 確認内容 | 状態 |
+|---|---|---|
+| 001 | BA導入・6知識エリア | 原稿維持、構成確認 |
+| 002 | BAの目的・役割・権限 | 原稿維持、抜粋確認 |
+| 003 | BACCMの6概念と相互関係 | 基本説明あり |
+| 004 | ニーズ・要求・デザイン | 基本説明あり |
+| 005 | チェンジ・現状将来 | 基本説明あり |
+| 006 | ソリューション・代替案 | 基本説明あり |
+| 007 | 関係者・役割・利害 | 基本説明あり |
+| 008 | 価値・成果・便益 | 基本説明あり |
+| 009 | コンテキスト・業界知識 | 基本説明あり |
+| 010 | 7原則・マインドセット | 7原則の説明と適用例あり、公式価値観の詳細照合待ち |
+| 060 | 思考能力7 | 分類と意思決定・学習の定義補強 |
+| 061 | 行動特性5・ビジネス知識5 | 時間管理・方法論知識の定義補強 |
+| 062 | コミュニケーション4・対人5・ツール3 | 12能力の行動例と有効性表あり |
+| 063 | アジャイル | 反復・知識エリア対応あり |
+| 064 | BI・10.14 | 知識エリア対応・受付開始定義補強 |
+| 065 | IT・10.13・10.24 | 知識エリア対応補強 |
+| 066 | ビジネスアーキテクチャ・BPM | 両視点の知識エリア対応補強 |
+| 067 | 独立ケース・6知識エリア | 基本説明あり |
+| 068 | 新旧ECBA・9領域 | 配分表・復習例あり |
+| 069 | 英語模試 | 50問の要素数確認、設問内容監査待ち |
+| 070 | 総復習 | BACCM・知識エリア・実務応用あり |
+
+修正コミット：060 1e262277c706a1ed1e31dc0f0e792d6e48ceabac、061 131c4b9d48f0c7e421c80fe30a692bbb5f31fdf5、064 818b078264d1ab04a00b2afcf0aa9e713e875e2c、065 7fdbb88e13bf16f5b5daccf11397fb6222dc5510、066 e535d496efed6c3d1e9c9f0706728ed7b5ec69f8。
+第23工程の全70話の部分確認は一巡。30タスク・50技法・29能力・5視点・6概念・7原則は割当と基本説明の確認段階。011〜019の詳細検証、全項目の個別A/B/C/D評価、36活動の本文別詳細照合、公式本文の全下位要素の確認、独立校閲は未完了。第24工程と併せて実施する。第069話の日本語補足は今回再検査していない。
