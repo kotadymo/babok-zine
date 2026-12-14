@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.7
+# 学習範囲対応表 v0.8
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -313,3 +313,22 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 8.5 | 058 | ソリューション限界・エンタープライズ限界 | 推奨行動 | 8c242d76e8b3fba00ac5dc245f21cc15e8212ef5 | [公式PDF](https://www.iiba.org/contentassets/19a073362f19461ab2c22fcbb937b22e/task-card-recommend-actions.pdf) |
 
 前回と合わせ、30タスクの主要入出力の照合が一巡。指針・関係者・全要素、技法50・能力29・専門視点5・Standard共有価値観・ECBA活動36の詳細照合、独立校閲、記事横断の整合性検査は未完了。今回の原稿修正は入出力の該当箇所を中心とし、他の記述との全件整合性は未検証。
+
+
+## 第24工程：技法10.1〜10.10の本文確認・補強（2026-12-14）
+一次資料：[IIBA BABOK Techniques目次](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[公式用語集](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/)、[v3正誤表](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/babok-guide-errata/)。50技法の名称・節番号を公式目次で確認。個別技法の詳細本文は取得できなかった。以下は担当記事の該当箇所の部分確認と教材独自の適用上の補足であり、公式のUsage Considerations全項目を照合したものではない。
+
+| 技法 | 話数 | 確認・補強 | コミット |
+|---|---|---|---|
+| 10.1 | 047 | 受入基準と評価基準の区別、測定条件あり | 変更なし |
+| 10.2 | 030 | 順序、状態、分割、運用、限界あり | 変更なし |
+| 10.3 | 054 | 戦略と目標・指標・施策の関係、因果と測定負担 | 482a988dc71e14296fa6e7bd6e90ac730e3607e9 |
+| 10.4 | 033 | 比較調査と市場分析の使い分け、情報の制約 | 3d40d2a006fff0e8499e1d7b068f79d7ce55b0b4 |
+| 10.5 | 020 | 発散・収束・追加分析の必要性あり | 変更なし |
+| 10.6 | 036 | 能力マップとプロセス分析の使い分け | 0d2f71d2009214008c87ba0698eb35df553327d9 |
+| 10.7 | 039 | 今回の技法見出し抽出では該当本文を抽出できず、前回補強を維持。再確認待ち | 変更なし |
+| 10.8 | 032 | 9要素、公共サービスへの適用、限界あり | 変更なし |
+| 10.9 | 044 | 定義上の条件と行動制約、規則の確認 | 8a52b4353ddd368d46b317d8212c670edced7493 |
+| 10.10 | 024 | 協働ゲームの選択条件・模擬体験の限界 | b1802204fbcefc4532ce0adbb17cf7ffe8969c8e |
+
+残課題：10.7の該当本文再確認、10.11〜10.50の詳細検査、全技法の公式本文の目的・説明・要素・利用上の考慮事項との照合、独立校閲。今回追加の補足は教材独自の説明。執筆進捗管理表の文字数更新は未実施。
