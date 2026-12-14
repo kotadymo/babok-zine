@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.17
+# 学習範囲対応表 v0.18
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -498,3 +498,25 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 
 修正コミット：027 14bcb8fed4e4ee5e5fc9fa61f8014247808ef019、045 5af3e3caab6dfad01180ea0ede0aee2768ec6975、048 8d93b88973056b60c856e6f2d31b9e422892b425、049 baabcdb7774fa0322ef746e45bd7c7de7a143716、055 ca749e2cc57d5683608e64a2f1bc5840a9a3349d、058 ec23f793062312d7221aebf128b16b7a96bafbe9。
 累計24/36活動の担当本文部分評価。残り7.1〜9.4の12活動。全修正記事は従来の概算文字数で4千〜5千字。新規の実務例は教材独自の仮想例で、正式承認・実測値の追加はない。修正後の全件再取得、独立校閲、進捗管理表再集計、公式全文照合は未実施。055の仮定の地域別再来庁増加と共通ケースの実測値の区別、各記事のBABOKタスク番号とECBA活動番号の表記統一は第25・27工程で再確認する。
+
+
+## 第24工程：ECBA活動7.1〜9.4の担当本文評価（2026-12-14）
+既存の36活動独自要約に基づき担当12記事の見出し、関連本文抜粋、演習を再取得して確認。今回は公式資料の新規取得なし。評価基準は前回と同じ（A=定義・具体例・適用判断、B=基本説明あり・補強余地、C=言及のみ、D=記載なし）。修正後は追記内容に基づく暫定自己評価であり公式採点ではない。
+
+| 活動 | 話数 | 修正前→修正後 | 確認根拠・修正 |
+|---|---|---|---|
+| 7.1 | 022 | A→A | 受け手別の詳細度、理解確認、第三問の報告場面 |
+| 7.2 | 012 | A→A | 関係者一覧・マップ・ペルソナ、関与障壁と頻度 |
+| 7.3 | 023 | B→A | 指摘の記録、対応結果の共有、再確認と継続協働 |
+| 7.4 | 007 | A→A | 立場・動機・懸念の区別、代表性の確認 |
+| 8.1 | 035 | A→A | TOBE-01の三目標、成果と機能の区別 |
+| 8.2 | 057 | B→A | 障害と価値機会を対応付ける仮想例、KPI-03と地域平均の表記補正 |
+| 8.3 | 053 | A→A | 要求・設計・成果・KPIの関連、第二問 |
+| 8.4 | 054 | A→A | KPI定義、測定条件、目標と実測、活動1.4・8.4の既存補足 |
+| 9.1 | 021 | B→A | 情報の正確性と状況適合性、確認結果と保留事項の記録 |
+| 9.2 | 038 | A→A | 制約、移行準備条件、延期・範囲調整の判断例 |
+| 9.3 | 065 | B→A | 技術情報の出所・確認日、互換性、専門家との統合検討 |
+| 9.4 | 066 | B→A | BPMNの適用条件、必須規則と任意の枠組み、準拠の区別 |
+
+修正コミット：021 6dd761449f22be9858f85d65b101249c267c7c6c、023 97456fd526c4c20e0b316e868731b3d190830c00、057 0777ae0500702b029356c8af6c4afb866e52eeb7、065 55600ef2ae7b46ccd984cbf6e036a488f077f825、066 28bfa31ec991e120d058ff2b7fe5618a5f42cb0c。
+累計36/36活動の担当本文部分評価が一巡。暫定自己評価A=36（前3回合計でB→A=16、A→A=20）。全修正記事は従来の概算文字数で4千〜5千字。新規実務例は教材独自の仮想例であり、正式承認や実測値を追加していない。公式BABOK全文の全要素、技法の全利用上の考慮事項、能力の全有効性指標、専門視点の全下位要素、Reference Mapの全参照先、独立校閲は未完了。第24工程の主要項目・担当本文検査は一巡したが、公式全文照合を完了したとは扱わない。次は第25工程の共通ケース・成果物ID・承認状態・数値の横断整合性検査。進捗管理表再集計、全修正記事の再取得確認、演習監査は未完了。
