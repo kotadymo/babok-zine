@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.15
+# 学習範囲対応表 v0.16
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -451,3 +451,28 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 069日本語補足 | 50問60分・五領域と下位比率の公式出典、端数調整注記 | e40b3e07daabf7d375f60037135f0fc399be7c0a |
 
 36活動はBlueprint pp.2–3と対応表の独自要約を照合し、指導下の活動、ニーズ優先順位、設計成果物作成、情報の状況適合等を補正。各担当記事の本文を今回すべて再取得して確認したわけではない。BACCM六概念・BA役割と責任・アプローチの担当本文の詳細照合、36活動の本文別評価、模試全設問の監査、独立校閲、進捗表再集計は残る。010は5377字（既存の4千〜5千字目標を超過、3千〜6千字の許容範囲）。
+
+
+## 第24工程：BACCM・BA定義の補正（前回修正の追記）
+前回の002、003、006、008の修正コミットを記録：002 cba9c16fb1409c908356884524e79fc7cba1a5f6、003 c6a4b1b2c26cbe9d0baafa328c808db4d54a5088、006 628e5dc71f6c3e9ad59a41d0997bfb83d4ec9a60、008 d9b0ed7ea72e3f6b7e8a91e99b952d2b9241cb5f。006・008と003一覧のコンテキストとの関係、002のニーズを明示。
+
+## 第24工程：ECBA活動1.1〜3.4の担当本文評価（2026-12-14）
+既存の36活動独自要約を基準に担当10記事の見出し、学習ポイント、演習、関連本文抜粋を確認。今回は公式資料の新規取得なし。編集用評価：A=定義・具体例・適用判断あり、B=基本説明あり・具体例の補強余地、C=言及のみ、D=記載なし。公式採点ではなく、修正後評価は今回の追記内容に基づく暫定自己評価。
+
+| 活動 | 話数 | 修正前→修正後 | 確認根拠・修正 |
+|---|---|---|---|
+| 1.1 | 002 | B→A | 状況別活動選択・指導者への相談を追加 |
+| 1.2 | 003 | A→A | 六概念の関係と第1・3問 |
+| 1.3 | 008 | B→A | 製造・教育・行政の価値と指標の例 |
+| 1.4 | 054 | B→A | 達成・未達、価値評価、測定条件を追加 |
+| 2.1 | 010 | A→A | 仮説修正と第1問 |
+| 2.2 | 010 | B→A | 価値観を行動に適用する例 |
+| 2.3 | 010 | A→A | 七原則と第2・3問 |
+| 2.4 | 060（061・062補足） | A→A | 能力別適用例と演習。061・062は前工程の確認を利用 |
+| 3.1 | 016 | A→A | 役割・権限の区別と第1・3問 |
+| 3.2 | 011 | A→A | 予測型・適応型と第1・3問 |
+| 3.3 | 009 | A→A | 組織条件と第2・3問 |
+| 3.4 | 040 | B→A | デザインから要求へのフィードバック、版管理 |
+
+修正コミット：002 011407a2120f9047b042e619812db3634c1f497f、008 23e9a9e9d46833f20d9dbb3cf2abfc001e0797bb、010 cc88495e236f654e610d5c2b05cdb6b530cc82f1、040 bc495621f36a389151ddfba03beceee751407409、054 769a9a79a272be97661685b2ab041351bec4b7b4。
+12/36活動の担当本文部分評価を実施。残り4.1〜9.4の24活動。054は8.4にも対応するが、領域8の評価は次の工程に残す。002、010、054は推奨5千字超、許容6千字以内。独立校閲・更新後の全件再取得確認・文字数管理表再集計・公式本文全項目照合は未実施。
