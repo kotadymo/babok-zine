@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.12
+# 学習範囲対応表 v0.13
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -409,3 +409,18 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 10.50 | 020 | フォーカスグループとの選択、終了時確認 | 6551a48679e5641d8818ec8eb9ff64a4a89d9f79 |
 
 50/50技法の担当本文部分検査が一巡。公式全文の利用上の考慮事項との照合、29基礎能力、5専門視点、Standard共有価値観、ECBA36活動の詳細検証、独立校閲、進捗管理表の再集計、SVGのBlogger実表示確認は未完了。次は29基礎能力の詳細検証。
+
+
+## 第24工程：29基礎コンピテンシーの詳細確認（2026-12-14）
+一次資料：[ECBA Exam Blueprint V1.1 pp.5–6](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf)、[The Business Analysis Standard 3.4](https://www.iiba.org/knowledgehub/the-business-analysis-standard/3-mindset-for-effective-business-analysis/3-4-foundational-competencies/)。Blueprintの該当2ページの画像とStandard公開本文を確認。060〜062の本文を取得し、公式29項目の分類・名称と照合。個別の目的・定義・有効性指標のBABOK第9章全文との逐項照合ではなく、教材独自の定義・行動・評価例の点検。
+
+| 分類 | 項目数 | 話数 | 確認・修正 | コミット |
+|---|---:|---|---|---|
+| 分析的思考と問題解決 | 7 | 060 | 7名称・行動・評価例確認。第1問の評価的思考を公式能力の意思決定を問う問題へ置換。Standardが重視する5能力を明示 | 470ac08c132500b0ef66e36f53ad21471a9f0b53 |
+| 行動特性 | 5 | 061 | 倫理・説明責任・信頼性の違い、整理と時間管理の表記統一 | 3a8aa0e76f1421926817d0e1170e50834d53a5a3 |
+| ビジネス知識 | 5 | 061 | 5名称と行動・評価例を確認、方法論知識の表記統一 | 同上 |
+| コミュニケーション | 4 | 062 | 個別の英語名と定義・目的欄追加 | 760b97ce8dd8724d373b60bf41e00b373a022903 |
+| 対人スキル | 5 | 062 | 同上 | 同上 |
+| ツールとテクノロジー | 3 | 062 | 同上 | 同上 |
+
+29/29の名称・分類と総復習3記事の行動・評価例を確認。主担当の個別記事との全件横断照合、BABOK本文の公式有効性指標との照合、独立校閲は未完了。次は5専門視点、Standard共有価値観、ECBA36活動の詳細確認。文字数管理表の再集計は未実施。
