@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.8
+# 学習範囲対応表 v0.9
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -332,3 +332,23 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 10.10 | 024 | 協働ゲームの選択条件・模擬体験の限界 | b1802204fbcefc4532ce0adbb17cf7ffe8969c8e |
 
 残課題：10.7の該当本文再確認、10.11〜10.50の詳細検査、全技法の公式本文の目的・説明・要素・利用上の考慮事項との照合、独立校閲。今回追加の補足は教材独自の説明。執筆進捗管理表の文字数更新は未実施。
+
+
+## 第24工程：技法10.7・10.11〜10.20の本文確認・補強（2026-12-14）
+一次資料：[IIBA BABOK Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[IIBA公式用語集](https://production.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/)。公式目次で名称・節番号を確認し、用語集で一部定義を参照。個別技法の公式全文の照合ではない。9記事の関連本文を取得し、以下の教材独自の補足を追加した。
+
+| 技法 | 話数 | 確認・補強 | コミット |
+|---|---|---|---|
+| 10.7 | 039 | 前回未抽出の本文を確認、技法とタスク入出力を区別 | 6531e5ca51594a8fec5303aed37c412aa8167ef9 |
+| 10.11 | 040 | 概念関係・業務用語・他モデルとの違いあり | 変更なし |
+| 10.12 | 043 | データ辞書とモデル、状態モデルの使い分け | fc70bd0e5ba5932fb09afbcb163bc1efaa32d4ce |
+| 10.13 | 065 | DFDの階層、境界入出力の整合、適用限界 | ca6896349fb4547c0fa12993287f487fce600aec |
+| 10.14 | 064 | 分析目的・探索と検証・品質・因果の限界あり | 変更なし |
+| 10.15 | 043 | モデルの制約と実データ品質の区別 | fc70bd0e5ba5932fb09afbcb163bc1efaa32d4ce |
+| 10.16 | 052 | 不確実性下の判断、シナリオと決定木、採点の限界 | 696bf97445cf6fd6c7ab5d1c97d1f520c6a2cecb |
+| 10.17 | 044 | 決定表・決定木・意思決定要求図、10.16との区別 | bef38b09369147c4d045cc8e59a281b318f7687a |
+| 10.18 | 019 | 文書の承認・版・適用範囲と観察による補完あり | 変更なし |
+| 10.19 | 011 | 工数と期間の区別、見積り幅、前提、限界あり | 変更なし |
+| 10.20 | 039 | ROI・NPVに単純回収期間とNPVゼロの便益境界を追加 | 6531e5ca51594a8fec5303aed37c412aa8167ef9 |
+
+20/50技法の担当本文の部分検査が一巡。公式本文の利用上の考慮事項全項目の照合、独立校閲、残り10.21〜10.50の本文確認、進捗管理表の文字数更新は未完了。
