@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.3
+# 学習範囲対応表 v0.4
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -201,3 +201,33 @@ BA専門職2.5%=001/002/016、主要概念5%=003〜009/041、能力5%=全29行�
 
 修正コミット：022 108bdd21ad09947a4d0730e25165ec3c87116219、023 cdebdc052d02cb5837bf1f5e3b6fb0b01807c103、037 6a8e37a091f9fa20135cf3ae7d7b2f8eee2168ea、039 e73852d2c7e9e03e99df4dbf05ceada6c9e26c79。
 残り：040〜070の担当項目の再取得検査、001〜010の基本概念・原則、011〜019の前回部分確認の詳細検証、全項目の公式本文照合・独立校閲。項目別A/B/C/Dの最終判定は未実施。
+
+
+## 第23工程：040〜059本文部分検査（2026-12-14）
+対象20記事を再取得し、見出し、入出力の記述、具体例の抜粋を確認。公式本文全下位要素との照合ではない。今回は外部資料の再取得なし。
+
+| 話数 | 対象 | 確認・修正 |
+|---|---|---|
+| 040 | 7.1、10.11、能力6 | 仕様・概念モデル・反復 |
+| 041 | 10.30 | 要求分類・測定条件 |
+| 042 | 10.34・35、能力7 | 分析とモデル・現状将来 |
+| 043 | 10.12・15 | 実体・関係・辞書 |
+| 044 | 10.9・17 | 規則と手順・決定表 |
+| 045 | 10.41 | 境界・外部依存 |
+| 046 | 10.42・47・48 | ストーリー・例外・相互作用 |
+| 047 | 7.2、10.1 | 受入と評価基準を区別 |
+| 048 | 7.3 | 成果・VAL-01追記を明確化 |
+| 049 | 7.4、10.22・44 | 機能分解・状態遷移 |
+| 050 | 7.5、10.49、能力16 | タスク入力・成果を補強 |
+| 051 | 10.36 | 忠実度・仮説・限界 |
+| 052 | 7.6、10.16、能力2 | 重み付き評価・感度 |
+| 053 | 総合演習 | 要求・設計・試験・承認 |
+| 054 | 8.1、10.3・28 | 指標と測定記録の区別 |
+| 055 | 8.2 | 性能分析とKPI識別子の区別 |
+| 056 | 8.3 | 内部限界・原因仮説 |
+| 057 | 8.4 | 組織・外部要因 |
+| 058 | 8.5、能力26 | 行動推奨・教育の効果 |
+| 059 | 総合演習 | 評価5タスク・未達報告 |
+
+修正コミット：047 b437e62f1041dd817076e80b57847c4d288466b1、048 5d3a73c8dd6232eca74dcd28fb2518c648387394、050 75e847edc591a64d6cddd1e9cd3c2828c530295e、054 72b5225f361311683cedbe914b43d24b6993b389、055 37dcf0c802bc96ff93972c0314410b9dd5de0e64。
+残課題：060〜070、001〜010、011〜019の詳細確認。KPI識別子の全記事横断確認、049の状態名の一貫性、VAL-01の版管理、技法の適用条件・限界、公式本文全要素照合、項目別A/B/C/D判定は未完了。
