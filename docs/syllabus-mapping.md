@@ -1,4 +1,4 @@
-# 学習範囲対応表 v0.10
+# 学習範囲対応表 v0.11
 確認日 2026-12-13。一次資料: [BABOK Tasks](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/tasks/)、[Techniques](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/techniques/)、[Perspectives](https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/perspectives/)、[ECBA Blueprint v1.1](https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf) pp.1–6、[Standard](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)、[日本語等翻訳版](https://www.iiba.org/business-analysis-certifications/multilanguage-resources/)。用語は編集用仮訳、公式日本語版の表記は執筆時に確認。
 
 状態は設計割当済。本文の部分検査は末尾の第23工程記録を参照。公式目次・Blueprintの列挙単位を照合したもので、公式本文の全下位要素の逐語照合・Reference Mapの全リンク確認は未完。技法名・能力名は仮訳。
@@ -371,3 +371,22 @@ IIBA Task Cards v2.0 (2025) の各PDFの入出力図を確認し、15記事の�
 | 10.30 | 041 | 品質条件の優先度、検証費用、未承認閾値の扱い | a8e3e3a49cecf20a18a8d9e36164a954c3af24a3 |
 
 30/50技法の担当本文の部分検査が一巡。残り10.31〜10.50、公式本文の全利用上の考慮事項との照合、独立校閲、進捗管理表の文字数更新は未完了。
+
+
+## 第24工程：技法10.31〜10.40の本文確認・補強（2026-12-14）
+担当9記事の関連本文を再取得し、10技法の説明、適用例、限界を確認した。既存の公式目次対応を利用し、今回は外部公式資料の再取得・個別技法の公式全文照合を行っていない。追加内容は教材独自の実務説明。
+
+| 技法 | 話数 | 確認・補強 | コミット |
+|---|---|---|---|
+| 10.31 | 019 | 観察による行動変化、条件比較、面談との補完 | e0a78571d764d051260c36ebb1770116f1d8bc93 |
+| 10.32 | 016 | 報告・協働・権限の区別、モデルの限界あり | 変更なし |
+| 10.33 | 027 | 一対一比較、分類、優先順位と実装順序の区別 | 7ba71d15b6b351da533ac0cadfa09bdfc86073cb |
+| 10.34 | 042 | 処理能力差による滞留の仮想計算、測定条件 | 4fbb82dc3c5c53527cbbec3475937deaba111ff5 |
+| 10.35 | 042 | モデルと分析の役割の区別、現場測定との照合 | 4fbb82dc3c5c53527cbbec3475937deaba111ff5 |
+| 10.36 | 051 | 使い捨て型・発展型、品質、誤認防止 | 4601073f4a5a440505b36b0e30fe897f2bc1b7e8 |
+| 10.37 | 021 | レビューの目的、参加者、指摘管理、承認との区別あり | 変更なし |
+| 10.38 | 037 | 不確実性、評価尺度、対応、残留リスク、監視あり | 変更なし |
+| 10.39 | 013 | 役割別操作権限、実際の設定確認、RACIとの区別あり | 変更なし |
+| 10.40 | 034 | 正式な技法名を見出しに明示、原因仮説の反証と対策評価 | 25d11dabe191e2d95a42feedb587a428f64eea73 |
+
+40/50技法の担当本文の部分検査が一巡。残り10.41〜10.50の本文確認、公式全文との利用上の考慮事項の照合、独立校閲、執筆進捗管理表の文字数更新は未完了。034の既存本文の「5Whyを十分な根拠が得られるまで続ける」といった表現は、原因の深さと証拠の区別について最終校閲で再確認する。
